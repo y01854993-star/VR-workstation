@@ -1,64 +1,37 @@
-name: Build APK
-
+name: build
 on:
-  workflow_dispatch:
   push:
-    branches: [main, master]
-
+    branches-ignore: [build-logs]
+  workflow_dispatch:
 permissions:
   contents: write
-
 jobs:
-  build:
+  apk:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '17'
-
-      - name: Unpack project files
-        run: unzip -o project.zip
-
-      - name: Download Cardboard SDK (pinned version, Apache-2.0)
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.11.1" }
+      - name: build
+        shell: bash
         run: |
-          git clone https://github.com/googlevr/cardboard.git cardboard
-          git -C cardboard checkout 8bd424da7f1e399255a1b6e7c02be8e281ecc974
-
-      - name: Add our app module to the Cardboard build
+          unzip -oq vr-stage1.zip -d src
+          cd src
+          mkdir -p app/src/main/assets
+          curl -sSL -o app/src/main/assets/hand_landmarker.task https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+          gradle --console=plain :app:assembleDebug 2>&1 | tee "$GITHUB_WORKSPACE/build-log.txt"
+      - uses: actions/upload-artifact@v4
+        with: { name: vr-apk, path: src/app/build/outputs/apk/debug/app-debug.apk }
+      - name: publish log
+        if: always()
+        shell: bash
         run: |
-          cp -r vrworkstation cardboard/vrworkstation
-          echo "include ':sdk', ':vrworkstation'" > cardboard/settings.gradle
-
-      - name: Install Android SDK parts
-        run: |
-          SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
-          yes | "$SDKM" --licenses > /dev/null || true
-          "$SDKM" "platforms;android-35" "ndk;29.0.14206865" "cmake;3.22.1"
-
-      - name: Build debug APK
-        working-directory: cardboard
-        run: ./gradlew :vrworkstation:assembleDebug --no-daemon --stacktrace
-
-      - name: Collect APK
-        run: |
-          mkdir -p out
-          cp cardboard/vrworkstation/build/outputs/apk/debug/*.apk out/VRWorkstation-build-${{ github.run_number }}.apk
-          ls -la out
-
-      - name: Save APK as artifact (backup download)
-        uses: actions/upload-artifact@v4
-        with:
-          name: VRWorkstation-apk
-          path: out/*.apk
-
-      - name: Publish APK on the Releases page (direct .apk download)
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh release create "build-${{ github.run_number }}" out/*.apk \
-            --title "VR Workstation build ${{ github.run_number }}" \
-            --notes "Test build. Install the .apk on the phone." 
+          { echo "STATUS: ${{ job.status }}"; grep -nE '^e: |error:|FAILURE|What went wrong|Could not' -A4 build-log.txt | head -80; echo ----; tail -n 40 build-log.txt; } > BUILD_LOG.txt
+          git config user.name ci; git config user.email ci@users.noreply.github.com
+          git checkout --orphan build-logs
+          git rm -rf --quiet . || true
+          git add BUILD_LOG.txt
+          git commit -qm log
+          git push -f origin build-logs
