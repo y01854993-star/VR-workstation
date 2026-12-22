@@ -24,6 +24,9 @@ jobs:
           gradle --console=plain :app:assembleDebug 2>&1 | tee "$GITHUB_WORKSPACE/build-log.txt"
       - uses: actions/upload-artifact@v4
         with: { name: vr-apk, path: src/app/build/outputs/apk/debug/app-debug.apk }
+      - name: release
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release create "apk-${{ github.run_number }}" src/app/build/outputs/apk/debug/app-debug.apk --title "APK ${{ github.run_number }}" --notes "Debug build"
       - name: publish log
         if: always()
         shell: bash
