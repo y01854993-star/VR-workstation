@@ -19,8 +19,6 @@ jobs:
         run: |
           unzip -oq vr-stage1.zip -d src
           cd src
-          mkdir -p app/src/main/assets
-          curl -sSL -o app/src/main/assets/hand_landmarker.task https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
           gradle --console=plain :app:assembleDebug 2>&1 | tee "$GITHUB_WORKSPACE/build-log.txt"
       - uses: actions/upload-artifact@v4
         with: { name: vr-apk, path: src/app/build/outputs/apk/debug/app-debug.apk }
