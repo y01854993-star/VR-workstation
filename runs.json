@@ -2,27 +2,27 @@
   "total_count": 1,
   "workflow_runs": [
     {
-      "id": 51786927083,
+      "id": 51788682198,
       "name": "build",
-      "node_id": "WFR_kwLOWYR-bs8AAAAMDr3L6w",
+      "node_id": "WFR_kwLOWYR-bs8AAAAMDtiT1g",
       "head_branch": "main",
-      "head_sha": "953bb52157b123ccc48be9c06e6fae5a1f213840",
+      "head_sha": "35e6fd0c8a08f1774196ca99a67a881891cdcc05",
       "path": ".github/workflows/build.yml",
-      "display_title": "Quick VR settings, keyboard v2, cinema, 3D dims/real size/OBJ, assist…",
-      "run_number": 22,
+      "display_title": "Click/drag deadzone and smoothing, browser tabs, hand glow, adaptive …",
+      "run_number": 23,
       "event": "push",
       "status": "completed",
-      "conclusion": "success",
+      "conclusion": "failure",
       "workflow_id": 459083300,
-      "check_suite_id": 139966330409,
-      "check_suite_node_id": "CS_kwDOWYR-bs8AAAAglqS2KQ",
-      "url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/51786927083",
-      "html_url": "https://github.com/y01854993-star/VR-workstation/actions/runs/51786927083",
+      "check_suite_id": 139971328257,
+      "check_suite_node_id": "CS_kwDOWYR-bs8AAAAglvD5AQ",
+      "url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/51788682198",
+      "html_url": "https://github.com/y01854993-star/VR-workstation/actions/runs/51788682198",
       "pull_requests": [
 
       ],
-      "created_at": "2026-12-25T12:43:21Z",
-      "updated_at": "2026-12-25T12:44:46Z",
+      "created_at": "2026-12-25T12:58:14Z",
+      "updated_at": "2026-12-25T12:59:08Z",
       "actor": {
         "login": "y01854993-star",
         "id": 291575939,
@@ -48,7 +48,7 @@
       "referenced_workflows": [
 
       ],
-      "run_started_at": "2026-12-25T12:43:21Z",
+      "run_started_at": "2026-12-25T12:58:14Z",
       "triggering_actor": {
         "login": "y01854993-star",
         "id": 291575939,
@@ -70,19 +70,19 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "jobs_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/51786927083/jobs",
-      "logs_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/51786927083/logs",
-      "check_suite_url": "https://api.github.com/repos/y01854993-star/VR-workstation/check-suites/139966330409",
-      "artifacts_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/51786927083/artifacts",
-      "cancel_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/51786927083/cancel",
-      "rerun_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/51786927083/rerun",
+      "jobs_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/51788682198/jobs",
+      "logs_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/51788682198/logs",
+      "check_suite_url": "https://api.github.com/repos/y01854993-star/VR-workstation/check-suites/139971328257",
+      "artifacts_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/51788682198/artifacts",
+      "cancel_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/51788682198/cancel",
+      "rerun_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/51788682198/rerun",
       "previous_attempt_url": null,
       "workflow_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/workflows/459083300",
       "head_commit": {
-        "id": "953bb52157b123ccc48be9c06e6fae5a1f213840",
-        "tree_id": "c305806228cd6a5041eda6f54831a29435498448",
-        "message": "Quick VR settings, keyboard v2, cinema, 3D dims/real size/OBJ, assistant presets",
-        "timestamp": "2026-12-25T12:43:18Z",
+        "id": "35e6fd0c8a08f1774196ca99a67a881891cdcc05",
+        "tree_id": "f30a6db2d4d86a771f9b49448be2c3ad59ac33c7",
+        "message": "Click/drag deadzone and smoothing, browser tabs, hand glow, adaptive quality",
+        "timestamp": "2026-12-25T12:58:11Z",
         "author": {
           "name": "claude",
           "email": "claude@users.noreply.github.com"
