@@ -2,27 +2,27 @@
   "total_count": 1,
   "workflow_runs": [
     {
-      "id": 51938813771,
+      "id": 52080968498,
       "name": "build",
-      "node_id": "WFR_kwLOWYR-bs8AAAAMF8tnSw",
+      "node_id": "WFR_kwLOWYR-bs8AAAAMIESDMg",
       "head_branch": "main",
-      "head_sha": "02e8377ed00c5b1e0a703fac1ea1aaca525e3723",
+      "head_sha": "9c2d6d5980369285ca9bed6f501d0fc43741d31e",
       "path": ".github/workflows/build.yml",
-      "display_title": "Ring remote control: remove MediaPipe, remote wizard/diag, grab/size …",
-      "run_number": 25,
+      "display_title": "Restore hand tracking (gaze+pinch), keep new UI, remote optional, top…",
+      "run_number": 26,
       "event": "push",
       "status": "completed",
       "conclusion": "success",
       "workflow_id": 459083300,
-      "check_suite_id": 140399640726,
-      "check_suite_node_id": "CS_kwDOWYR-bs8AAAAgsHiAlg",
-      "url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/51938813771",
-      "html_url": "https://github.com/y01854993-star/VR-workstation/actions/runs/51938813771",
+      "check_suite_id": 140807043662,
+      "check_suite_node_id": "CS_kwDOWYR-bs8AAAAgyMD6Tg",
+      "url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/52080968498",
+      "html_url": "https://github.com/y01854993-star/VR-workstation/actions/runs/52080968498",
       "pull_requests": [
 
       ],
-      "created_at": "2026-12-26T11:06:30Z",
-      "updated_at": "2026-12-26T11:07:31Z",
+      "created_at": "2026-12-27T08:23:36Z",
+      "updated_at": "2026-12-27T08:25:07Z",
       "actor": {
         "login": "y01854993-star",
         "id": 291575939,
@@ -48,7 +48,7 @@
       "referenced_workflows": [
 
       ],
-      "run_started_at": "2026-12-26T11:06:30Z",
+      "run_started_at": "2026-12-27T08:23:36Z",
       "triggering_actor": {
         "login": "y01854993-star",
         "id": 291575939,
@@ -70,19 +70,19 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "jobs_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/51938813771/jobs",
-      "logs_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/51938813771/logs",
-      "check_suite_url": "https://api.github.com/repos/y01854993-star/VR-workstation/check-suites/140399640726",
-      "artifacts_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/51938813771/artifacts",
-      "cancel_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/51938813771/cancel",
-      "rerun_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/51938813771/rerun",
+      "jobs_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/52080968498/jobs",
+      "logs_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/52080968498/logs",
+      "check_suite_url": "https://api.github.com/repos/y01854993-star/VR-workstation/check-suites/140807043662",
+      "artifacts_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/52080968498/artifacts",
+      "cancel_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/52080968498/cancel",
+      "rerun_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/52080968498/rerun",
       "previous_attempt_url": null,
       "workflow_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/workflows/459083300",
       "head_commit": {
-        "id": "02e8377ed00c5b1e0a703fac1ea1aaca525e3723",
-        "tree_id": "f5488bdfecbf3fde5aa43f6ce892b4b5f44a4e5e",
-        "message": "Ring remote control: remove MediaPipe, remote wizard/diag, grab/size modes, menu nav, rounded windows",
-        "timestamp": "2026-12-26T11:06:27Z",
+        "id": "9c2d6d5980369285ca9bed6f501d0fc43741d31e",
+        "tree_id": "8f0d2ec710bb98e021be863a73eac78385138675",
+        "message": "Restore hand tracking (gaze+pinch), keep new UI, remote optional, top bar",
+        "timestamp": "2026-12-27T08:23:33Z",
         "author": {
           "name": "claude",
           "email": "claude@users.noreply.github.com"
