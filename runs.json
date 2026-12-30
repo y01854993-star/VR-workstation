@@ -2,27 +2,27 @@
   "total_count": 1,
   "workflow_runs": [
     {
-      "id": 52154428215,
+      "id": 52531706241,
       "name": "build",
-      "node_id": "WFR_kwLOWYR-bs8AAAAMJKVrNw",
+      "node_id": "WFR_kwLOWYR-bs8AAAAMOyI5gQ",
       "head_branch": "main",
-      "head_sha": "88216ced5e0a1bced4d056b14ed39dd1620a2c95",
+      "head_sha": "f6fb79251550cb3f74a101c2e4a353575b136003",
       "path": ".github/workflows/build.yml",
-      "display_title": "Cinema levels, SBS 3D video, 6 worlds with ambient sound, game polish",
-      "run_number": 28,
+      "display_title": "Screenshots, custom hand gestures, session restore, calibration grid,…",
+      "run_number": 29,
       "event": "push",
       "status": "completed",
-      "conclusion": "success",
+      "conclusion": "failure",
       "workflow_id": 459083300,
-      "check_suite_id": 141014274042,
-      "check_suite_node_id": "CS_kwDOWYR-bs8AAAAg1RsP-g",
-      "url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/52154428215",
-      "html_url": "https://github.com/y01854993-star/VR-workstation/actions/runs/52154428215",
+      "check_suite_id": 142058690937,
+      "check_suite_node_id": "CS_kwDOWYR-bs8AAAAhE1uZeQ",
+      "url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/52531706241",
+      "html_url": "https://github.com/y01854993-star/VR-workstation/actions/runs/52531706241",
       "pull_requests": [
 
       ],
-      "created_at": "2026-12-27T18:44:17Z",
-      "updated_at": "2026-12-27T18:45:49Z",
+      "created_at": "2026-12-29T13:33:43Z",
+      "updated_at": "2026-12-29T13:34:48Z",
       "actor": {
         "login": "y01854993-star",
         "id": 291575939,
@@ -48,7 +48,7 @@
       "referenced_workflows": [
 
       ],
-      "run_started_at": "2026-12-27T18:44:17Z",
+      "run_started_at": "2026-12-29T13:33:43Z",
       "triggering_actor": {
         "login": "y01854993-star",
         "id": 291575939,
@@ -70,19 +70,19 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "jobs_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/52154428215/jobs",
-      "logs_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/52154428215/logs",
-      "check_suite_url": "https://api.github.com/repos/y01854993-star/VR-workstation/check-suites/141014274042",
-      "artifacts_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/52154428215/artifacts",
-      "cancel_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/52154428215/cancel",
-      "rerun_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/52154428215/rerun",
+      "jobs_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/52531706241/jobs",
+      "logs_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/52531706241/logs",
+      "check_suite_url": "https://api.github.com/repos/y01854993-star/VR-workstation/check-suites/142058690937",
+      "artifacts_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/52531706241/artifacts",
+      "cancel_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/52531706241/cancel",
+      "rerun_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/runs/52531706241/rerun",
       "previous_attempt_url": null,
       "workflow_url": "https://api.github.com/repos/y01854993-star/VR-workstation/actions/workflows/459083300",
       "head_commit": {
-        "id": "88216ced5e0a1bced4d056b14ed39dd1620a2c95",
-        "tree_id": "02299d71cc341b81495bfebb54c00538f01adef0",
-        "message": "Cinema levels, SBS 3D video, 6 worlds with ambient sound, game polish",
-        "timestamp": "2026-12-27T18:44:14Z",
+        "id": "f6fb79251550cb3f74a101c2e4a353575b136003",
+        "tree_id": "3526c773dfdee179daadd87f0367d29360f1bb34",
+        "message": "Screenshots, custom hand gestures, session restore, calibration grid, first-run tip",
+        "timestamp": "2026-12-29T13:33:39Z",
         "author": {
           "name": "claude",
           "email": "claude@users.noreply.github.com"
